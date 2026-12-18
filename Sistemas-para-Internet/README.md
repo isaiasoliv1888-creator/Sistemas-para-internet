@@ -93,7 +93,8 @@ Diferente de formações focadas apenas na teoria, essa **graduação** da UniCe
 
 ```bash
 # Formação Complementar e Certificados
-A graduação de Sistemas para Internet contém 26 matérias, mas quando você estuda tecnologia, cursos extras nunca são o suficiente. Aqui deixo uma lista de certificados e cursos que fiz para ajudar na minha graduação e complementar meus conhecimentos:
+A graduação de Sistemas para Internet contém 26 matérias, mas quando você estuda tecnologia, cursos extras nunca são o suficiente.
+Aqui deixo uma lista de certificados e cursos que fiz para ajudar na minha graduação e complementar meus conhecimentos:
 
 > Desenvolvimento Web com PHP e Banco de Dados — Udemy
 > WordPress do Básico ao Avançado — Udemy
